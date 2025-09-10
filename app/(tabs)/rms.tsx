@@ -3,8 +3,10 @@ import React from 'react'
 
 export default function rms() {
   return (
-    <View>
-      <Text>rms</Text>
+    <View className="flex-1 items-center justify-center bg-white">
+      <Text className="text-xl font-bold text-blue-500">
+        Welcome to Nativewind!
+      </Text>
     </View>
   )
 }

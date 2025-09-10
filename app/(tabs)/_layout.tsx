@@ -1,32 +1,42 @@
-import { Tabs } from "expo-router";
+import { Tabs, Slot } from "expo-router";
 import FontAwesome from "@expo/vector-icons/FontAwesome";
+import { Drawer } from "expo-router/drawer";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+import React from "react";
 
 export default function TabsLayout() {
   return (
     <Tabs
       screenOptions={{
-        headerShown: true,
+        headerShown: false,
         tabBarActiveTintColor: "#8b5cf6",
       }}
     >
       <Tabs.Screen
-        name="home"
+        name="dashboard"
         options={{
-          title: "Home",
-          tabBarIcon: ({ color }) => (
-            <FontAwesome name="home" size={22} color={color} />
-          ),
+          title: "Dashboard",
         }}
       />
       <Tabs.Screen
-        name="profile"
+        name="happenings"
         options={{
-          title: "Profile",
-          tabBarIcon: ({ color }) => (
-            <FontAwesome name="user" size={22} color={color} />
-          ),
+          title: "Happenings",
+        }}
+      />
+      <Tabs.Screen
+        name="rms"
+        options={{
+          title: "RMS",
+        }}
+      />
+      <Tabs.Screen
+        name="quick-quiz"
+        options={{
+          title: "Quick Quiz",
         }}
       />
     </Tabs>
+
   );
 }
