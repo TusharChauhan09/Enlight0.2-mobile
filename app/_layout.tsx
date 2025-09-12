@@ -1,4 +1,3 @@
-import { FontAwesome5 } from "@expo/vector-icons";
 import { Drawer } from "expo-router/drawer";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "../styles/globals.css";
@@ -22,18 +21,22 @@ export default function RootLayout() {
         <Drawer.Screen
           name="(tabs)"
           options={{
-            drawerLabel: "Dashboard",
-            title: "Dashboard",
-            
-            headerRight: () => (
-              <FontAwesome5
-                name="bell"
-                size={30}
-                color="black"
-                solid={false}
-                style={{ marginRight: 15 }}
-              />
-            ),
+            drawerLabel: "Home",
+            title: "Dashboard", // Default title, will be overridden by active tab
+          }}
+        />
+        <Drawer.Screen
+          name="assignment"
+          options={{
+            drawerLabel: "Assignment",
+            title: "Assignment",
+          }}
+        />
+        <Drawer.Screen
+          name="tenToThrive"
+          options={{
+            drawerLabel: "Ten To Thrive",
+            title: "Ten To Thrive",
           }}
         />
       </Drawer>
