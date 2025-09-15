@@ -4,9 +4,11 @@ module.exports = function (api) {
     presets: [
       ["babel-preset-expo", { jsxImportSource: "nativewind" }],
       "nativewind/babel",
+      "babel-preset-expo",
     ],
     plugins: [
-      "react-native-worklets/plugin", // ✅ Reanimated Worklets plugin
+      "react-native-paper/babel",
+      "react-native-paper/babel", // ✅ Reanimated Worklets plugin
     ],
   };
 };

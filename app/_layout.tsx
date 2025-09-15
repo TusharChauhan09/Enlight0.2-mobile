@@ -1,10 +1,14 @@
 import { Drawer } from "expo-router/drawer";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "../styles/globals.css";
+import { PaperProvider } from "react-native-paper";
+import themes from "@/lib/themes";
+
 
 export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
+      <PaperProvider theme={themes}>
       <Drawer
         screenOptions={{
           headerStyle: {
@@ -40,6 +44,8 @@ export default function RootLayout() {
           }}
         />
       </Drawer>
+      </PaperProvider>
     </GestureHandlerRootView>
   );
 }
+
